@@ -1,7 +1,18 @@
 git:
   ignoreWhitespaceInDiffView: false
+  diffRenderers:
+    - type: rawGit
 
 gui:
-  border: 'rounded'
-  nerdFontsVersion: '3'
+  tabWidth: 2
+  expandFocusedSidePanel: true
+  expandedSidePanelWeight: 4
+  shrinkSidePanelsToContent: true
+  showRootItemInFileTree: false
+  separateStagedAndUnstagedFiles: false
+  showRandomTip: false
   showBottomLine: false
+  showPanelJumps: false
+  nerdFontsVersion: '3'
+  commandLogSize: 4
+  border: 'rounded'
